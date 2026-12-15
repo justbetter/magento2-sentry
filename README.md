@@ -144,7 +144,7 @@ grouping (`sentry/issue_grouping/*`).
 
 | Name | Default | Description |
 |---|---|---|
-| `strip_static_content_version` | `false` | Strip `version1234567890/` from stacktrace filenames so a static content deploy does not create new issues. |
+| `strip_static_content_version` | `false` | Strip the static content version (`version1234567890/`, any number of digits) from stacktrace filenames so a static content deploy does not create new issues. |
 | `strip_store_code` | `false` | Strip the store code from stacktrace filenames. Replaces the first occurrence only. |
 | `add_action_context` | `false` | Send the Magento controller action of the current page (for example `catalog_product_view`, the same value Magento adds to the body tag) to the browser. Every Javascript event gets the `magento.route`, `magento.controller`, `magento.action` and `magento.full_action` tags, `event.transaction` is set to the full action name, and the pageload transaction is named after the action instead of the URL path. |
 

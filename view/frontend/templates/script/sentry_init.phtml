@@ -67,7 +67,7 @@ if (typeof Sentry !== 'undefined') {
             }
 
             <?php if ($stripStaticContentVersion): ?>
-                frame.filename = frame.filename.replace(/version[0-9]{10}\//, '');
+                frame.filename = frame.filename.replace(/version[0-9]+\//, '');
             <?php endif ?>
             <?php if ($stripStoreCode): ?>
                 <?php // phpcs:disable Generic.Files.LineLength ?>
